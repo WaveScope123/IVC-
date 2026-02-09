@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine WebApp</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Beispiel: Webfont-Einbindung für Harrion BC, falls vorhanden -->
+    <link rel="stylesheet" href="HarrionBC.css">
+</head>
+<body>
+    <img src="logo.png" alt="Logo" class="logo">
+    <div class="logo-underline"></div>
+    <div class="menu-icon" id="menuIcon">
+        <span></span>
+        <span></span>
+        <span></span>
+        <div class="dropdown-menu" id="dropdownMenu">
+            <a href="#" class="dropdown-link" data-page="membership">Membership</a>
+            <a href="#" class="dropdown-link" data-page="concept">Our Concept</a>
+            <a href="#" class="dropdown-link" data-page="about">About</a>
+            <a href="#" class="dropdown-link" data-page="contact">Contact us</a>
+        </div>
+    </div>
+    <div id="main-content">
+        <div class="slide-up-text">
+            <h1 class="slide-up-title">Welcome to IVC</h1>
+            <p>IVC is more than a market research service.<br>
+            We are a focused partner for private investors who want to navigate the fast-moving world of financial markets with clarity and discipline.</p>
+            <p>Through in-depth analysis of equities, commodities and cryptocurrencies, we identify market structures, sector strength and high-quality opportunities worth observing. Our work is designed to support thoughtful decision-making. Not by providing signals, but by delivering context, structure and insight.</p>
+            <p>IVC exists to reduce noise, save time and help investors approach markets with greater confidence and independence.</p>
+            <button class="learn-more-btn" id="learnMoreBtn">Learn more</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
